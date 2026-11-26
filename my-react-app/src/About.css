@@ -1,0 +1,14 @@
+.about {
+  color: white;
+  text-align: left;
+  padding: 70px 10%;
+  background-color: var(--blueblack);
+}
+.about h1 { color: var(--gold); font-size: 45px; margin-bottom: 25px; }
+.about p { font-size: 23px; line-height: 1.8; color: #ccc; }
+
+@media (max-width: 600px) {
+  .about { padding: 50px 7%; }
+  .about h1 { font-size: 35px; }
+  .about p { font-size: 18px; }
+}

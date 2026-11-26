@@ -1,0 +1,28 @@
+.skills {
+  color: white;
+  padding: 70px 10%;
+  display: flex; align-items: center; justify-content: space-between;
+  min-height: 550px;
+  background-color: var(--blueblack);
+}
+.skills-image { width: 40%; text-align: center; }
+.skills-image img { width: 350px; height: 320px; object-fit: contain; }
+.skills-content { width: 55%; text-align: center; }
+.skills-content h1 { color: var(--gold); font-size: 45px; margin-bottom: 40px; }
+.skill { display: inline-block; margin: 20px; text-align: center; }
+.skill img { width: 75px; height: 75px; }
+.skill h3 { font-size: 22px; margin-top: 12px; }
+
+@media (max-width: 900px) {
+  .skills-image img { width: 280px; height: 250px; }
+}
+@media (max-width: 600px) {
+  .skills { padding: 50px 5%; flex-direction: column; min-height: auto; }
+  .skills-image, .skills-content { width: 100%; }
+  .skills-image { margin-bottom: 30px; }
+  .skills-image img { width: 260px; height: 230px; }
+  .skills-content h1 { font-size: 35px; }
+  .skill { margin: 15px; }
+  .skill img { width: 60px; height: 60px; }
+  .skill h3 { font-size: 18px; }
+}

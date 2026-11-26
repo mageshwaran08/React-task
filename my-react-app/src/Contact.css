@@ -1,0 +1,24 @@
+.contact {
+  color: white;
+  padding: 70px 10%;
+  display: flex; align-items: center; justify-content: space-between;
+  background-color: var(--blueblack);
+}
+.contact-image { width: 45%; text-align: center; }
+.contact-image img { width: 350px; height: 300px; object-fit: contain; }
+.contact-content { width: 45%; text-align: left; }
+.contact-content h1 { color: var(--gold); font-size: 45px; margin-bottom: 25px; }
+.contact-content p { font-size: 19px; margin: 20px 0; color: #ccc; }
+.contact-content a { color: var(--gold); font-size: 19px; }
+
+@media (max-width: 900px) {
+  .contact-image img { width: 280px; height: 250px; }
+}
+@media (max-width: 600px) {
+  .contact { padding: 50px 7%; flex-direction: column; }
+  .contact-image, .contact-content { width: 100%; }
+  .contact-image { margin-bottom: 30px; }
+  .contact-image img { width: 260px; height: 230px; }
+  .contact-content h1 { font-size: 35px; }
+  .contact-content p { font-size: 17px; }
+}

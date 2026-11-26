@@ -1,0 +1,12 @@
+.thankyou {
+  background-color: rgba(0, 0, 0, 0.97);
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid var(--gold);
+}
+.thankyou h1 { color: var(--gold); font-size: 35px; padding: 20px; }
+.thankyou p { color: #aaa; padding-bottom: 20px; }
+
+@media (max-width: 600px) {
+  .thankyou h1 { font-size: 27px; }
+}
